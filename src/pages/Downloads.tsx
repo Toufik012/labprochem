@@ -6,8 +6,8 @@ import { FileText, Maximize } from 'lucide-react'
 
 const pdfs = [
     {
-        thumbnail: '/images/price_list-2025.png',
-        title: 'Price List 2025',
+        thumbnail: '/images/PRICELIST2026-2028.png',
+        title: 'Price List 2026-2028',
         file: '/pdfs/price_list/PRICE LIST 2026-28.pdf'
     },
    
