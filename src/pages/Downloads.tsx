@@ -8,7 +8,7 @@ const pdfs = [
     {
         thumbnail: '/images/price_list-2025.png',
         title: 'Price List 2025',
-        file: '/pdfs/price_list/Price List 2025.pdf'
+        file: '/pdfs/price_list/PRICE LIST 2026-28.pdf'
     },
    
    
